@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Recipe Finder - Recipes</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/recipes.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/recipes.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Simple Recipe Finder</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipe-details.html">Recipe Details</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="shopping-list.html">Shopping List</a>
+            <a href="add-recipe.html">Add Recipe</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Explore Recipes</h2>
+        <p>Search for a meal by name or choose a category.</p>
+
+        <section class="search-area">
+            <label for="searchInput">Recipe name:</label>
+            <input type="text" id="searchInput" placeholder="Example: chicken">
+            <button type="button" id="searchButton">Search</button>
+
+            <label for="categorySelect">Category:</label>
+            <select id="categorySelect">
+                <option value="">All categories</option>
+            </select>
+            <button type="button" id="categoryButton">Filter</button>
+        </section>
+
+        <p id="resultsMessage">Loading recipes...</p>
+        <div id="recipeResults" class="recipe-list"></div>
+    </main>
+
+    <footer>
+        <p>Recipe information provided by TheMealDB.</p>
+    </footer>
+</body>
+</html>

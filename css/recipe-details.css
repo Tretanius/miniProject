@@ -1,0 +1,29 @@
+/* Recipe details page styles */
+.details-search {
+    background-color: #e8efe8;
+    border: 1px solid #cbd9ce;
+    margin: 15px 0;
+    padding: 15px;
+}
+
+.details-search label {
+    display: block;
+}
+
+.details-search input {
+    width: 280px;
+}
+
+.recipe-information {
+    margin: 20px 0;
+}
+
+.recipe-information img {
+    border: 1px solid #dddddd;
+    max-width: 100%;
+    width: 360px;
+}
+
+.recipe-information li {
+    margin: 7px 0;
+}

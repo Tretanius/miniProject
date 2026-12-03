@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Recipe Finder - Shopping List</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/shopping-list.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/shopping-list.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Simple Recipe Finder</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipe-details.html">Recipe Details</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="shopping-list.html">Shopping List</a>
+            <a href="add-recipe.html">Add Recipe</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Shopping List</h2>
+        <p>Add products that you need to buy.</p>
+
+        <section class="add-item-area">
+            <label for="itemInput">Product:</label>
+            <input type="text" id="itemInput" placeholder="Enter product name">
+            <button type="button" id="addItemButton">Add Item</button>
+        </section>
+
+        <p id="itemCount"></p>
+        <ul id="shoppingItems"></ul>
+    </main>
+
+    <footer>
+        <p>Simple Recipe Finder - Shopping List</p>
+    </footer>
+</body>
+</html>

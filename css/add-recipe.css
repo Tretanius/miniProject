@@ -1,0 +1,33 @@
+/* Add Recipe form styles */
+#recipeForm {
+    background-color: #f7f7f2;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+#recipeForm > label {
+    display: block;
+    margin-top: 12px;
+}
+
+#recipeForm input[type="text"],
+#recipeForm select,
+#recipeForm textarea {
+    display: block;
+    width: 100%;
+}
+
+#recipeForm fieldset {
+    border: 1px solid #cccccc;
+    margin: 15px 0;
+    padding: 12px;
+}
+
+.choice-label {
+    display: inline-block;
+    margin: 5px 12px 5px 0;
+}
+
+#recipeForm input[type="submit"] {
+    margin-top: 15px;
+}

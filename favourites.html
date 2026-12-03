@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Recipe Finder - Favourites</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/favourites.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/favourites.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Simple Recipe Finder</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipe-details.html">Recipe Details</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="shopping-list.html">Shopping List</a>
+            <a href="add-recipe.html">Add Recipe</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Favourite Recipes</h2>
+        <p>This page uses a JavaScript array of recipe objects.</p>
+
+        <label for="favouriteSearch">Search favourites:</label>
+        <input type="text" id="favouriteSearch" placeholder="Enter recipe name">
+        <button type="button" id="favouriteSearchButton">Search</button>
+        <button type="button" id="showAllButton">Show all</button>
+
+        <p id="favouriteCount"></p>
+        <div id="favouriteResults" class="recipe-list"></div>
+    </main>
+
+    <footer>
+        <p>Simple Recipe Finder - Favourites</p>
+    </footer>
+</body>
+</html>

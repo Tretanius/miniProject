@@ -1,0 +1,22 @@
+/* Home page styles */
+.welcome-section {
+    background-color: #e8efe8;
+    border: 1px solid #cbd9ce;
+    margin-bottom: 25px;
+    padding: 25px;
+    text-align: center;
+}
+
+.welcome-section h2 {
+    font-size: 30px;
+}
+
+#homeRecipes {
+    text-align: center;
+}
+
+@media only screen and (max-width: 600px) {
+    .welcome-section h2 {
+        font-size: 24px;
+    }
+}

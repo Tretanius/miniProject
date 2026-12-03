@@ -1,0 +1,22 @@
+/* Recipes page styles */
+.search-area {
+    background-color: #e8efe8;
+    border: 1px solid #cbd9ce;
+    margin: 15px 0;
+    padding: 15px;
+}
+
+.search-area label {
+    display: block;
+    margin-top: 8px;
+}
+
+.search-area input,
+.search-area select {
+    width: 280px;
+}
+
+#resultsMessage {
+    color: #315b42;
+    font-weight: bold;
+}

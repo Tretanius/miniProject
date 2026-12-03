@@ -1,0 +1,14 @@
+/* Favourites page styles */
+#favouriteSearch {
+    width: 280px;
+}
+
+#favouriteCount {
+    color: #315b42;
+    font-weight: bold;
+}
+
+.favourite-delete {
+    background-color: #8d3434;
+    border-color: #8d3434;
+}

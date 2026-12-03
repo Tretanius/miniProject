@@ -1,0 +1,29 @@
+/* Shopping list page styles */
+.add-item-area {
+    background-color: #e8efe8;
+    border: 1px solid #cbd9ce;
+    padding: 15px;
+}
+
+.add-item-area label {
+    display: block;
+}
+
+#itemInput {
+    width: 280px;
+}
+
+#shoppingItems {
+    padding-left: 22px;
+}
+
+#shoppingItems li {
+    border-bottom: 1px solid #dddddd;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+.delete-item {
+    background-color: #8d3434;
+    border-color: #8d3434;
+}
